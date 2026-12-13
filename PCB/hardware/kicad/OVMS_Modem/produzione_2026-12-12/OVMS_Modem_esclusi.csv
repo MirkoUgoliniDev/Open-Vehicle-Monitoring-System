@@ -1,0 +1,13 @@
+Ref,Valore,Motivo
+C8,NC,DNP (non montato)
+C9,NC,DNP (non montato)
+C10,NC,DNP (non montato)
+C11,NC,DNP (non montato)
+JP1,Expansion,saldato a mano
+R21,0R,DNP (non montato)
+TP1,USB_BOOT,escluso dalla distinta
+TP2,VDD_1V8P,escluso dalla distinta
+TP3,USB_D+,escluso dalla distinta
+TP4,USB_D-,escluso dalla distinta
+TP5,USB_5V,escluso dalla distinta
+TP6,GND,escluso dalla distinta

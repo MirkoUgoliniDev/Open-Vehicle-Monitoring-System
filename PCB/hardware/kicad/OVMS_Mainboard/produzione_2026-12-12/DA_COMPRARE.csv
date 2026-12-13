@@ -1,0 +1,7 @@
+Scheda,Riferimento,Quantità per scheda,Descrizione,LCSC,Alternativa,Nota
+OVMS_Mainboard,JP1,2,"Zoccolo femmina 1x14 passo 2,00 mm alto 4,3 mm (Kinghelm KH-2FH-1X14P-H4.3)",C2938436,C22373849,Saldatura a mano
+OVMS_Mainboard,"J2,J9,J11",3,"Presa RJ12 schermata TE 5555154-1",C305970,,Saldatura a mano
+OVMS_Mainboard,J10,1,"Micro-Fit 3.0 2 poli orizzontale Molex 43650-0200",C192562,,Saldatura a mano
+OVMS_Mainboard,RF1-RF3,3,"SMA femmina da pannello BWSMA-KWE-Z001",C496551,,Saldatura a mano
+OVMS_Mainboard,J8,1,"Connettore di programmazione 2x3 passo 2,54 mm (box header)",C11214,,Saldatura a mano
+OVMS_Modem,JP1,2,"Pettine maschio 1x14 passo 2,00 mm diritto (Kinghelm KH-2PH180-1X14P-L8.7)",C2938456,C2905960,"Saldatura a mano; stessa serie Kinghelm degli zoccoli"

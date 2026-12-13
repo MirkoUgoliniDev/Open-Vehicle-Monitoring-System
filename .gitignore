@@ -1,0 +1,14 @@
+# KiCad local history (nested git repository)
+.history/
+# Local reference documents (datasheets, notes): not part of the repository
+/Docs/
+# KiCad work files: temporary folders, netlist caches, vendor datasheets
+PCB/hardware/kicad/**/_tmp_claude/
+PCB/hardware/kicad/**/*.net.pkl
+PCB/hardware/kicad/OVMS_Modem/Docs/
+__pycache__/
+# Private and local material: never published
+/Firmware/docs/
+/HANDOFF_OPENSOURCE_*.md
+# Machine-specific settings (local paths)
+/Firmware/.vscode/settings.json

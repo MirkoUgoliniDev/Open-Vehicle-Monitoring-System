@@ -1,0 +1,296 @@
+(footprint "RJ12_TE_5555154-1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TE 5555154-1 RJ12 6P6C schermato, THT orizzontale (footprint Antmicro, Apache-2.0); modello 3D semplificato OVMS")
+	(tags "Connector")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(layer "F.SilkS")
+		(uuid "084aa3a0-0544-4ee7-b990-3005b519d887")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Value" "RJ12_TE_5555154-1"
+		(at 0 18.95 0)
+		(layer "F.Fab")
+		(uuid "544673e3-175a-41a3-a1d4-64eee412bf0a")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a0af0ff-1e95-4951-a830-c24bb4885bbe")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e3fdab1a-e024-4b12-8862-4967dd13da9f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.93 -1.52)
+		(end 10.27 -1.52)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90633391-2fcc-4b72-a5be-573df56b3d34")
+	)
+	(fp_line
+		(start -3.93 10.39)
+		(end -3.93 -1.52)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5918fc9f-2cb3-442d-949c-ead2927950dc")
+	)
+	(fp_line
+		(start -3.925 13.89)
+		(end -3.925 15.6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e68363d1-1162-4b88-9acd-ac139545a34c")
+	)
+	(fp_line
+		(start 10.27 -1.52)
+		(end 10.27 10.39)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ed954ccb-6cd2-4835-969e-61a9a87e1c5d")
+	)
+	(fp_line
+		(start 10.275 15.6)
+		(end 10.275 13.89)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "abde5c38-c280-438b-96ad-2b39c53de408")
+	)
+	(fp_circle
+		(center 0 -1.82)
+		(end 0.05 -1.82)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "60055a3d-c545-4242-9ac3-cac8ebc004c5")
+	)
+	(fp_rect
+		(start -5.32 -1.94)
+		(end 11.67 17.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cd97cdc3-d0c3-49a6-b1a4-78aac762fe22")
+	)
+	(fp_line
+		(start -3.925 -1.52)
+		(end 10.275 -1.52)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c8ac5dd4-692f-4751-95c3-6926d23eba39")
+	)
+	(fp_line
+		(start -3.925 17.02)
+		(end -3.925 -1.52)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3461fc6f-2275-40b4-81b4-d3e8926ca771")
+	)
+	(fp_line
+		(start 10.275 -1.52)
+		(end 10.275 17.02)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "16532762-45da-4be6-8f26-d39c57f386ec")
+	)
+	(fp_line
+		(start 10.275 17.02)
+		(end -3.925 17.02)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3063042c-6ace-4156-817e-460a87843b1f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -5.32 20.02 0)
+		(layer "F.Fab")
+		(uuid "5fc1324c-adce-45b2-bb89-343873c10156")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "Author: Antmicro"
+		(at -5.32 21.22 0)
+		(layer "F.Fab")
+		(uuid "5c249891-2b99-477e-96f9-557e8bcd4ec5")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "License: Apache-2.0"
+		(at -5.32 22.42 0)
+		(layer "F.Fab")
+		(uuid "94ac58ce-eb95-45ab-b5e0-31bfa06d3b9e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -1.905 8.89)
+		(size 3.33 3.33)
+		(drill 3.33)
+		(layers "*.Cu" "*.Mask")
+		(uuid "47693e03-8278-482e-93c9-afbb25a5b523")
+	)
+	(pad "" np_thru_hole circle
+		(at 8.255 8.89)
+		(size 3.33 3.33)
+		(drill 3.33)
+		(layers "*.Cu" "*.Mask")
+		(uuid "874c0f7f-59a9-47f8-9eb8-d2de79f2861c")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.509 1.509)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "498f5771-3148-4727-8cdf-17ffcde36fd8")
+	)
+	(pad "2" thru_hole circle
+		(at 1.27 2.54)
+		(size 1.509 1.509)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5e788464-725c-4e68-9324-3705e97772ba")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0)
+		(size 1.509 1.509)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "785e317f-d8d4-4a1d-8504-258051eb7eaf")
+	)
+	(pad "4" thru_hole circle
+		(at 3.81 2.54)
+		(size 1.509 1.509)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "401baa18-0549-47a1-8e9d-f1248f9e2285")
+	)
+	(pad "5" thru_hole circle
+		(at 5.08 0)
+		(size 1.509 1.509)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dfa31a71-ff41-4429-a404-0ef3d77c497c")
+	)
+	(pad "6" thru_hole circle
+		(at 6.35 2.54)
+		(size 1.509 1.509)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d575e12e-5e2b-49f8-9913-835b57a5a6c5")
+	)
+	(pad "SH" thru_hole circle
+		(at -3.685 11.94)
+		(size 2.475 2.475)
+		(drill 1.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5a9b5204-3404-471c-b018-fb42c9b22819")
+	)
+	(pad "SH" thru_hole circle
+		(at 10.035 11.94)
+		(size 2.475 2.475)
+		(drill 1.65)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d916d4e2-3853-42e4-899d-8c8c1ce84100")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/OVMS.3dshapes/RJ12_TE_5555154-1.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,129 @@
+(footprint "Molex_Micro-Fit_43650-0200_1x02_Horizontal_JLC"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Molex Micro-Fit 3.0 43650-0200 orizzontale (LCSC C192562). Impronta e modello: JLCEDA/EasyEDA Official Library")
+	(property "Reference" "REF**"
+		(at 0 -7 0)
+		(layer "F.SilkS")
+		(uuid "0a8cb097-debb-404d-87aa-8190b1c8d37e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Molex_Micro-Fit_43650-0200_1x02_Horizontal_JLC"
+		(at 0 7 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1741d15e-3a35-42cb-8bde-28a6607e1cae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C192562"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "294196d2-0ffe-471b-b74d-b423dfab9b41")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.8 -1.0)
+		(end 4.8 -1.0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "082b1cf5-35e4-4454-b6ef-674fd7ece883")
+	)
+	(fp_line
+		(start 4.8 -1.0)
+		(end 4.8 7.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7586f890-789a-4d85-8f81-984f76885c0c")
+	)
+	(fp_line
+		(start 4.8 7.4)
+		(end 4.8 7.4)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d5d7e35c-88e0-42a7-bf91-fe102dfe6308")
+	)
+	(fp_line
+		(start -4.8 7.4)
+		(end -4.8 -1.0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e796c4b8-a229-46b2-9745-c4b7838861dc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "556020cb-c031-4cb4-a86d-c42150e8a363")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "2" thru_hole circle
+		(at -1.5 0.0)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41df4aa4-b889-4123-98ed-fbcd3424020c")
+	)
+	(pad "1" thru_hole rect
+		(at 1.5 0.0)
+		(size 1.778 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4abde75c-0b2e-4713-86cf-e9d93a1fafd7")
+	)
+	(pad "" np_thru_hole circle
+		(at -0.0 4.32)
+		(size 3.0 3.0)
+		(drill 3.0)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5a34601b-9bb6-46b1-bb8f-2bad724bf6bf")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/OVMS.3dshapes/CONN-TH_2P-P3.00_MOLEX_436500200.step"
+		(offset
+			(xyz 0 -8.87 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

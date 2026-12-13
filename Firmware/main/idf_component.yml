@@ -1,0 +1,5 @@
+dependencies:
+  espressif/mdns: "^1.0.8"
+  espressif/cjson: ">=1.7.0"
+  idf:
+    version: ">=6.1.0"

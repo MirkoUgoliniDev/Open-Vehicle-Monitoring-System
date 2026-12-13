@@ -1,0 +1,10 @@
+#VRML V2.0 utf8
+# WS2812B-2020 (2.0 x 2.0 x 0.84 mm), simple model drawn for the OVMS mainboard, 12-12-2026.
+# Units: 0.1 inch. Origin at the footprint centre, Z=0 on the board top.
+Transform { translation 0.00000 0.00000 0.16535 children [ Shape { appearance Appearance { material Material { diffuseColor 0.95 0.95 0.92 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0 } } geometry Box { size 0.78740 0.78740 0.33071 } } ] }
+Transform { translation 0.00000 0.00000 0.33268 children [ Shape { appearance Appearance { material Material { diffuseColor 0.85 0.85 0.6 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0.2 } } geometry Box { size 0.59055 0.59055 0.00394 } } ] }
+Transform { translation -0.35433 0.21654 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0 } } geometry Box { size 0.11811 0.17717 0.07874 } } ] }
+Transform { translation -0.35433 -0.21654 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0 } } geometry Box { size 0.11811 0.17717 0.07874 } } ] }
+Transform { translation 0.35433 -0.21654 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0 } } geometry Box { size 0.11811 0.17717 0.07874 } } ] }
+Transform { translation 0.35433 0.21654 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0 } } geometry Box { size 0.11811 0.17717 0.07874 } } ] }
+Transform { translation -0.31496 0.31496 0.33858 children [ Shape { appearance Appearance { material Material { diffuseColor 0.15 0.15 0.15 specularColor 0.2 0.2 0.2 shininess 0.3 transparency 0 } } geometry Box { size 0.11811 0.11811 0.00787 } } ] }

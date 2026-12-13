@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "OVMS")(type "KiCad")(uri "${KIPRJMOD}/OVMS.pretty")(options "")(descr "Footprint custom OVMS v3.3"))
+)

@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2011-2026 Open Vehicles
+Copyright (c) 2026 Mirko Ugolini (ESP32-S3 port, ESP-IDF 6 port, RAII rework, new hardware)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+This license covers the firmware and the software in this repository, except
+the parts listed below, which keep their own licenses:
+
+- Third-party libraries under Firmware/components keep the license in their
+  own folder. In particular mongoose 6.11 is GPLv2, wolfSSL 4.7.0 is GPLv2 or
+  later and wolfSSH 1.4.10 is GPLv3; see the "License" section of README.md.
+- The KiCad hardware designs in PCB/hardware/kicad and the 3D case in Case are
+  licensed under CERN-OHL-P-2.0 (LICENSES/CERN-OHL-P-2.0.txt).
+- The documentation written for this fork (README files, LEGGIMI files and
+  design notes) is licensed under CC BY 4.0 (LICENSES/CC-BY-4.0.txt). The
+  original OVMS documentation in Client/ stays under the MIT license above.
+- Third-party 3D models keep their own licenses, listed in
+  PCB/hardware/kicad/THIRD_PARTY_3D_MODELS.md.

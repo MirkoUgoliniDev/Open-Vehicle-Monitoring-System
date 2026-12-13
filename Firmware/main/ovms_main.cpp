@@ -1,0 +1,97 @@
+#include "ovms_log.h"
+static const char *TAG = "ovms_main";
+
+#include <string>
+#include "sdkconfig.h"
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+#include "esp_system.h"
+#include "nvs_flash.h"
+#include <stdio.h>
+#include <string.h>
+#include "ovms.h"
+#include "ovms_peripherals.h"
+#include "ovms_housekeeping.h"
+#include "ovms_events.h"
+#include "ovms_config.h"
+#include "ovms_module.h"
+#include "ovms_boot.h"
+#include <esp_task_wdt.h>
+
+extern "C"
+  {
+  void app_main(void);
+  }
+
+// Set as soon as the task watchdog is initialised (see ovms_task_wdt_add()):
+static volatile bool s_twdt_ready = false;
+
+void ovms_task_wdt_add(void)
+  {
+  while (!s_twdt_ready)
+    vTaskDelay(1);
+  esp_err_t err = esp_task_wdt_add(NULL);
+  if (err != ESP_OK)
+    ESP_LOGE(TAG, "Task watchdog subscription failed for task %s: %s",
+      pcTaskGetName(NULL), esp_err_to_name(err));
+  }
+
+static class FrameworkInit
+  {
+  public:
+    inline FrameworkInit()
+      {
+      ESP_LOGI(TAG, "Set default logging level for * to %s",
+        CONFIG_LOG_DEFAULT_LEVEL == 5 ? "VERBOSE" :
+        CONFIG_LOG_DEFAULT_LEVEL == 4 ? "DEBUG" :
+        CONFIG_LOG_DEFAULT_LEVEL == 3 ? "INFO" :
+        CONFIG_LOG_DEFAULT_LEVEL == 2 ? "WARN" :
+        CONFIG_LOG_DEFAULT_LEVEL == 1 ? "ERROR" : "None");
+      esp_log_level_set("*",(esp_log_level_t)CONFIG_LOG_DEFAULT_LEVEL);
+
+#if !WDT_ALREADY_INITIALIZED
+      ESP_LOGI(TAG, "Initialising WATCHDOG...");
+      // If the TWDT was not initialized automatically on startup, manually intialize it now
+      esp_task_wdt_config_t config = {
+          .timeout_ms = 120 * 1000,
+          .idle_core_mask = 0,
+          .trigger_panic = true,
+      };
+      ESP_ERROR_CHECK(esp_task_wdt_init(&config));
+      s_twdt_ready = true;
+#else
+      // ESP-IDF initialises the TWDT in the main task, just before calling app_main()
+      ESP_LOGI(TAG, "WATCHDOG is initialised by ESP-IDF on startup...");
+#endif // WDT_ALREADY_INITIALIZED
+      }
+  } fwi  __attribute__ ((init_priority (0150)));
+
+Housekeeping* MyHousekeeping = NULL;
+Peripherals* MyPeripherals = NULL;
+
+void app_main(void)
+  {
+  s_twdt_ready = true;
+
+  if (nvs_flash_init() == ESP_ERR_NVS_NO_FREE_PAGES)
+    {
+    nvs_flash_erase();
+    nvs_flash_init();
+    }
+
+  ESP_LOGI(TAG, "Executing on CPU core %d",xPortGetCoreID());
+  AddTaskToMap(xTaskGetCurrentTaskHandle());
+  MyBoot.Init();
+
+  ESP_LOGI(TAG, "Mounting CONFIG...");
+  MyConfig.mount();
+
+  ESP_LOGI(TAG, "Configure logging...");
+  MyCommandApp.ConfigureLogging();
+
+  ESP_LOGI(TAG, "Registering default configs...");
+  MyConfig.RegisterParam("vehicle", "Vehicle", true, true);
+
+  ESP_LOGI(TAG, "Starting HOUSEKEEPING...");
+  MyHousekeeping = new Housekeeping();
+  }

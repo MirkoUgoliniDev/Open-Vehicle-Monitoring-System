@@ -1,0 +1,26 @@
+Ref,Valore,Motivo
+C18,NC,DNP (non montato)
+H1,MountingHole_3.2mm_M3,escluso dalla distinta
+H2,MountingHole_3.2mm_M3,escluso dalla distinta
+H3,MountingHole_3.2mm_M3,escluso dalla distinta
+H4,MountingHole_3.2mm_M3,escluso dalla distinta
+J2,RJ12 schermato (TE 5555154-1),saldato a mano
+J4,TERM_CAN1,escluso dalle posizioni (saldatura a mano o non è un componente)
+J5,TERM_CAN2,escluso dalle posizioni (saldatura a mano o non è un componente)
+J6,TERM_CAN3,escluso dalle posizioni (saldatura a mano o non è un componente)
+J8,PROG (ESP-Prog 2x3 box header),saldato a mano
+J9,RJ12 schermato (TE 5555154-1),saldato a mano
+J10,Micro-Fit 3.0 2P (43650-0200),saldato a mano
+J11,RJ12 schermato (TE 5555154-1),saldato a mano
+JP1,OVMS_Modem,escluso dalle posizioni (saldatura a mano o non è un componente)
+MDM3D,OVMS_Modem_3D,escluso dalla distinta
+RF1,GPS,saldato a mano
+RF2,GSM,saldato a mano
+RF3,WIFI,saldato a mano
+TP1,SP_CS1,escluso dalle posizioni (saldatura a mano o non è un componente)
+TP2,SP_CS2,escluso dalle posizioni (saldatura a mano o non è un componente)
+TP5,SP_INT1,escluso dalle posizioni (saldatura a mano o non è un componente)
+TP6,SP_INT2,escluso dalle posizioni (saldatura a mano o non è un componente)
+TP7,RST,escluso dalle posizioni (saldatura a mano o non è un componente)
+TP8,NET,escluso dalle posizioni (saldatura a mano o non è un componente)
+TP9,RI,escluso dalle posizioni (saldatura a mano o non è un componente)

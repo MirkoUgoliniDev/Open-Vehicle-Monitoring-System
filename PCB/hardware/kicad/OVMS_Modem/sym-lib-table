@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "OVMS")(type "KiCad")(uri "${KIPRJMOD}/OVMS.kicad_sym")(options "")(descr "Simboli custom OVMS v3.3"))
+)
